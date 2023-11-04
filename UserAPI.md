@@ -1,17 +1,17 @@
 ## User API
 |Method|URL|Description|
 |------|---|---|
-|POST|/user/join|[회원가입](https://github.com/MS5682/Parking_Management_System/wiki/UserAPI#%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85)|
+|POST|/user/join|[회원가입](https://github.com/MS5682/Parking_Management_System/wiki/UserAPI#회원가입)|
 |POST|/user/login|[로그인](https://github.com/MS5682/Parking_Management_System/wiki/UserAPI#로그인)|
-|GET|/user/list|유저 목록 조회|
-|GET|/user/update/:id|유저 업데이트를 위한 기존 정보 조회|
-|GET|/user/updateCar/:id|유저의 차 정보 업데이트를 위한 기존 정보 조회|
-|POST|/user/update/:id|유저의 정보를 수정|
-|POST|/user/delete/:id|유저의 정보 삭제|
-|POST|/user/updateCar/:current/:new|차 정보 수정|
-|POST|/user/updateCarVistor/:car_number/:visitor|방문자 차량 수정|
-|POST|/user/addCar/:id/:car_number/:visitor|방문자 차량 추가|
-|POST|/user/deleteCar/:car_number|차량 정보 삭제|
+|GET|/user/list|[유저 목록 조회](https://github.com/MS5682/Parking_Management_System/wiki/UserAPI#유저 목록 조회)|
+|GET|/user/update/:id|[유저 업데이트를 위한 기존 정보 조회](https://github.com/MS5682/Parking_Management_System/wiki/UserAPI#유저 업데이트를 위한 기존 정보 조회)|
+|GET|/user/updateCar/:id|[유저의 차 정보 업데이트를 위한 기존 정보 조회](https://github.com/MS5682/Parking_Management_System/wiki/UserAPI#유저의 차 정보 업데이트를 위한 기존 정보 조회)|
+|POST|/user/update/:id|[유저의 정보를 수정](https://github.com/MS5682/Parking_Management_System/wiki/UserAPI#유저의 정보를 수정)|
+|POST|/user/delete/:id|[유저의 정보 삭제](https://github.com/MS5682/Parking_Management_System/wiki/UserAPI#유저의 정보 삭제)|
+|POST|/user/updateCar/:current/:new|[차 정보 수정](https://github.com/MS5682/Parking_Management_System/wiki/UserAPI#차 정보 수정)|
+|POST|/user/updateCarVistor/:car_number/:visitor|[방문자 차량 수정](https://github.com/MS5682/Parking_Management_System/wiki/UserAPI#방문자 차량 수정)|
+|POST|/user/addCar/:id/:car_number/:visitor|[방문자 차량 추가](https://github.com/MS5682/Parking_Management_System/wiki/UserAPI#방문자 차량 추가)|
+|POST|/user/deleteCar/:car_number|[차량 정보 삭제](https://github.com/MS5682/Parking_Management_System/wiki/UserAPI#차량 정보 삭제)|
 
 ---
 ### 회원가입
