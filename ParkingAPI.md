@@ -1,8 +1,8 @@
 ## Parking API
 |Method|URL|Description|
 |------|---|---|
-|GET|/parking/:floor|층수에 따른 주차장 현황|
-|POST|/parking/info|주차장 현황 업데이트|
+|GET|/parking/:floor|[층수에 따른 주차장 현황]()|
+|POST|/parking/info|[주차장 현황 업데이트]()|
 
 ---
 ### 층수에 따른 주차장 현황
