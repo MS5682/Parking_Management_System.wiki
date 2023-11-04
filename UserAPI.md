@@ -1,7 +1,7 @@
 ## User API
 |Method|URL|Description|
 |------|---|---|
-|POST|/user/join|회원가입|
+|POST|/user/join|회원가입(https://github.com/MS5682/Parking_Management_System/wiki/UserAPI#%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85)|
 |POST|/user/login|로그인|
 |GET|/user/list|유저 목록 조회|
 |GET|/user/update/:id|유저 업데이트를 위한 기존 정보 조회|
