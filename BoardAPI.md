@@ -1,18 +1,18 @@
 ## Board API
 |Method|URL|Description|
 |------|---|---|
-|GET|/boards|게시판 목록 조회|
-|POST|/borads|게시판 생성|
-|DELETE|/borads/:boardCode|게시판 삭제|
-|POST|/borads/:boardCode/posts|게시글 생성|
-|GET|/borads/:boardCode/posts|게시글 목록 조회|
-|GET|/borads/:boardCode/posts/:postCode|게시글 조회|
-|PUT|/borads/:boardCode/posts/:postCode/comments/:commentCode|댓글 수정|
-|DELETE|/borads/:boardCode/posts/:postCode/comments/:commentCode|댓글 삭제|
-|POST|/borads/:boardCode/posts/:postCode/comments|댓글 작성|
-|GET|/borads/:boardCode/posts/:postCode/edit|기존 게시글 내용 가져오기|
-|PUT|/borads/:boardCode/posts/:postCode|게시글 수정|
-|DELETE|/borads/:boardCode/posts/:postCode|게시글 삭제|
+|GET|/boards|[게시판 목록 조회](https://github.com/MS5682/Parking_Management_System/wiki/BoardAPI#게시판-목록-조회)|
+|POST|/borads|[게시판 생성](https://github.com/MS5682/Parking_Management_System/wiki/BoardAPI#게시판-생성)|
+|DELETE|/borads/:boardCode|[게시판 삭제](https://github.com/MS5682/Parking_Management_System/wiki/BoardAPI#게시판-삭제)|
+|POST|/borads/:boardCode/posts|[게시글 생성](https://github.com/MS5682/Parking_Management_System/wiki/BoardAPI#게시판-생성)|
+|GET|/borads/:boardCode/posts|[게시글 목록 조회](https://github.com/MS5682/Parking_Management_System/wiki/BoardAPI#게시글-목록-조회)|
+|GET|/borads/:boardCode/posts/:postCode|[게시글 조회](https://github.com/MS5682/Parking_Management_System/wiki/BoardAPI#게시글-조회)|
+|PUT|/borads/:boardCode/posts/:postCode/comments/:commentCode|[댓글 수정](https://github.com/MS5682/Parking_Management_System/wiki/BoardAPI#댓글-수정)|
+|DELETE|/borads/:boardCode/posts/:postCode/comments/:commentCode|[댓글 삭제](https://github.com/MS5682/Parking_Management_System/wiki/BoardAPI#댓글-삭제)|
+|POST|/borads/:boardCode/posts/:postCode/comments|[댓글 작성](https://github.com/MS5682/Parking_Management_System/wiki/BoardAPI#댓글-작성)|
+|GET|/borads/:boardCode/posts/:postCode/edit|[기존 게시글 내용 가져오기](https://github.com/MS5682/Parking_Management_System/wiki/BoardAPI#기존-게시글-내용-가져오기)|
+|PUT|/borads/:boardCode/posts/:postCode|[게시글 수정](https://github.com/MS5682/Parking_Management_System/wiki/BoardAPI#게시글-수정)|
+|DELETE|/borads/:boardCode/posts/:postCode|[게시글 삭제](https://github.com/MS5682/Parking_Management_System/wiki/BoardAPI#게시글-삭제)|
 ---
 ### 게시판 목록 조회
 게시판들을 조회 합니다.
