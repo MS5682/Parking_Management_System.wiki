@@ -2,7 +2,7 @@
 |Method|URL|Description|
 |------|---|---|
 |GET|/notify|[알림 조회](https://github.com/MS5682/Parking_Management_System/wiki/NotifyAPI#알림-조회)|
-|POST|/notify/:notify_id|[알림 삭제](https://github.com/MS5682/Parking_Management_System/wiki/NotifyAPI#알림-조회)|
+|POST|/notify/:notify_id|[알림 삭제](https://github.com/MS5682/Parking_Management_System/wiki/NotifyAPI#알림-삭제)|
 
 ---
 ### 알림 조회
